@@ -1,0 +1,17 @@
+{
+  "model": "boxersample",
+  "dimensions": ["branch.name", "sales.product_category"],
+  "calculations": ["sales.sell_excl_ty_sum"],
+  "filters": [
+    { "field": "branch.is_active", "op": "=", "value": true },
+    { "field": "sales.is_return", "op": "=", "value": false },
+    {
+      "operator": "OR",
+      "conditions": [
+        { "field": "sales.product_category", "op": "=", "value": "Electronics" },
+        { "field": "sales.product_category", "op": "=", "value": "Furniture" }
+      ]
+    }
+  ],
+  "limit": 20
+}

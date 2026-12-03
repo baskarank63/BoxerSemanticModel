@@ -1,0 +1,8 @@
+{
+  "model": "boxersample",
+  "dimensions": ["branch.name"],
+  "calculations": ["sales.sell_excl_ty_sum"],
+  "filters": [
+    { "field": "branch.is_active", "op": "=", "value": true }
+  ]
+}

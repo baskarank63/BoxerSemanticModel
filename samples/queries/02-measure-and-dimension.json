@@ -1,0 +1,6 @@
+{
+  "model": "boxersample",
+  "dimensions": ["branch.name"],
+  "measures": ["sales.sell_excl_ty"],
+  "limit": 10
+}

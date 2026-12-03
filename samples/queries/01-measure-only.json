@@ -1,0 +1,4 @@
+{
+  "model": "boxersample",
+  "measures": ["sales.sell_excl_ty"]
+}

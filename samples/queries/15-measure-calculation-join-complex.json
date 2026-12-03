@@ -1,0 +1,20 @@
+{
+  "model": "boxersample",
+  "dimensions": ["branch.name"],
+  "measures": ["sales.quantity"],
+  "calculations": ["sales.sell_excl_ty_sum", "sales.sales_id_count"],
+  "filters": [
+    { "field": "branch.is_active", "op": "=", "value": true },
+    { "field": "sales.quantity", "op": ">", "value": 0 },
+    {
+      "operator": "OR",
+      "conditions": [
+        { "field": "sales.product_category", "op": "=", "value": "Electronics" },
+        { "field": "sales.product_category", "op": "=", "value": "Furniture" }
+      ]
+    }
+  ],
+  "order_by": [{ "field": "branch.name", "desc": false }],
+  "limit": 20,
+  "offset": 0
+}

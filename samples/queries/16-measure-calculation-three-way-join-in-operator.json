@@ -1,0 +1,13 @@
+{
+  "model": "boxersample",
+  "dimensions": ["calendar.year_month", "branch.region"],
+  "measures": ["sales.quantity"],
+  "calculations": ["sales.sell_excl_ty_sum"],
+  "filters": [
+    { "field": "sales.product_category", "op": "in", "value": ["Electronics", "Office"] },
+    { "field": "sales.is_return", "op": "=", "value": false }
+  ],
+  "order_by": [{ "field": "calendar.year_month", "desc": true }],
+  "limit": 20,
+  "offset": 0
+}

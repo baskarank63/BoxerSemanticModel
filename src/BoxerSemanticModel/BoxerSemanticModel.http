@@ -1,0 +1,6 @@
+@BoxerSemanticModel_HostAddress = http://localhost:5174
+
+GET {{BoxerSemanticModel_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

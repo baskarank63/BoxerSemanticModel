@@ -1,0 +1,1614 @@
+{
+  "name": "boxersample",
+  "dimensions": [
+    {
+      "name": "calendar.year_month",
+      "type": "string",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.month_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.quarter_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.day_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_type_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_date",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.month_start_date",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.is_weekend",
+      "type": "boolean",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.is_holiday",
+      "type": "boolean",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.holiday_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.season",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.period_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.period_description",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.created_by",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.updated_by",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.created_at",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.updated_at",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.status",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.remarks",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.branch_code",
+      "type": "string",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.name",
+      "type": "string",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.short_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.region",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.country",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.city",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.province",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.postal_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.address_line1",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.address_line2",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.manager_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.manager_email",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.phone_number",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.branch_type",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.business_unit",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.sales_channel",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.currency_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.opened_date",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.closed_date",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.is_active",
+      "type": "boolean",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.is_head_office",
+      "type": "boolean",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.status",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.created_by",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.updated_by",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.created_at",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.updated_at",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.description",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.remarks",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.transaction_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.invoice_number",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.customer_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.product_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.product_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.product_category",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.product_brand",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.supplier_name",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_channel",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.payment_method",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.currency_code",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.transaction_date",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.delivery_date",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.transaction_timestamp",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.is_return",
+      "type": "boolean",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.is_cancelled",
+      "type": "boolean",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.customer_type",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_person",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_region",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.order_status",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.fulfillment_status",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.source_system",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.created_by",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.updated_by",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.created_at",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.updated_at",
+      "type": "date",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.notes",
+      "type": "string",
+      "nullable": true,
+      "source_model": null
+    }
+  ],
+  "measures": [
+    {
+      "name": "calendar.calendar_id",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.year",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.month",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.quarter",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.week_number",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.day_number",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_type_id",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_year",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_month",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_quarter",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.sort_order",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.days_in_month",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.previous_year",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.next_year",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.branch_id",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.latitude",
+      "type": "decimal",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.longitude",
+      "type": "decimal",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.employee_count",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.floor_count",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.capacity",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.annual_target",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.monthly_target",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.rating",
+      "type": "decimal(3, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_id",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.calendar_id",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.branch_id",
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.quantity",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.returned_quantity",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.cancelled_quantity",
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.unit_price",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.discount_amount",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.tax_amount",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.cost_amount",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sell_excl_ty",
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sell_incl_ty",
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.profit_amount",
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.discount_percentage",
+      "type": "decimal(5, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.tax_percentage",
+      "type": "decimal(5, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.qty_ty",
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    }
+  ],
+  "calculations": [
+    {
+      "name": "calendar.calendar_id_sum",
+      "label": "Sum of calendar_id",
+      "description": "Sum of calendar.calendar_id.",
+      "formula": "SUM(calendar.calendar_id)",
+      "inputs": [
+        "calendar.calendar_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_id_count",
+      "label": "Count of calendar_id",
+      "description": "Count of non-null calendar.calendar_id values.",
+      "formula": "COUNT(calendar.calendar_id)",
+      "inputs": [
+        "calendar.calendar_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.year_sum",
+      "label": "Sum of year",
+      "description": "Sum of calendar.year.",
+      "formula": "SUM(calendar.year)",
+      "inputs": [
+        "calendar.year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.year_count",
+      "label": "Count of year",
+      "description": "Count of non-null calendar.year values.",
+      "formula": "COUNT(calendar.year)",
+      "inputs": [
+        "calendar.year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.month_sum",
+      "label": "Sum of month",
+      "description": "Sum of calendar.month.",
+      "formula": "SUM(calendar.month)",
+      "inputs": [
+        "calendar.month"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.month_count",
+      "label": "Count of month",
+      "description": "Count of non-null calendar.month values.",
+      "formula": "COUNT(calendar.month)",
+      "inputs": [
+        "calendar.month"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.quarter_sum",
+      "label": "Sum of quarter",
+      "description": "Sum of calendar.quarter.",
+      "formula": "SUM(calendar.quarter)",
+      "inputs": [
+        "calendar.quarter"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.quarter_count",
+      "label": "Count of quarter",
+      "description": "Count of non-null calendar.quarter values.",
+      "formula": "COUNT(calendar.quarter)",
+      "inputs": [
+        "calendar.quarter"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.week_number_sum",
+      "label": "Sum of week_number",
+      "description": "Sum of calendar.week_number.",
+      "formula": "SUM(calendar.week_number)",
+      "inputs": [
+        "calendar.week_number"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.week_number_count",
+      "label": "Count of week_number",
+      "description": "Count of non-null calendar.week_number values.",
+      "formula": "COUNT(calendar.week_number)",
+      "inputs": [
+        "calendar.week_number"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.day_number_sum",
+      "label": "Sum of day_number",
+      "description": "Sum of calendar.day_number.",
+      "formula": "SUM(calendar.day_number)",
+      "inputs": [
+        "calendar.day_number"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.day_number_count",
+      "label": "Count of day_number",
+      "description": "Count of non-null calendar.day_number values.",
+      "formula": "COUNT(calendar.day_number)",
+      "inputs": [
+        "calendar.day_number"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_type_id_sum",
+      "label": "Sum of calendar_type_id",
+      "description": "Sum of calendar.calendar_type_id.",
+      "formula": "SUM(calendar.calendar_type_id)",
+      "inputs": [
+        "calendar.calendar_type_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_type_id_count",
+      "label": "Count of calendar_type_id",
+      "description": "Count of non-null calendar.calendar_type_id values.",
+      "formula": "COUNT(calendar.calendar_type_id)",
+      "inputs": [
+        "calendar.calendar_type_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_year_sum",
+      "label": "Sum of fiscal_year",
+      "description": "Sum of calendar.fiscal_year.",
+      "formula": "SUM(calendar.fiscal_year)",
+      "inputs": [
+        "calendar.fiscal_year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_year_count",
+      "label": "Count of fiscal_year",
+      "description": "Count of non-null calendar.fiscal_year values.",
+      "formula": "COUNT(calendar.fiscal_year)",
+      "inputs": [
+        "calendar.fiscal_year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_month_sum",
+      "label": "Sum of fiscal_month",
+      "description": "Sum of calendar.fiscal_month.",
+      "formula": "SUM(calendar.fiscal_month)",
+      "inputs": [
+        "calendar.fiscal_month"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_month_count",
+      "label": "Count of fiscal_month",
+      "description": "Count of non-null calendar.fiscal_month values.",
+      "formula": "COUNT(calendar.fiscal_month)",
+      "inputs": [
+        "calendar.fiscal_month"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_quarter_sum",
+      "label": "Sum of fiscal_quarter",
+      "description": "Sum of calendar.fiscal_quarter.",
+      "formula": "SUM(calendar.fiscal_quarter)",
+      "inputs": [
+        "calendar.fiscal_quarter"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.fiscal_quarter_count",
+      "label": "Count of fiscal_quarter",
+      "description": "Count of non-null calendar.fiscal_quarter values.",
+      "formula": "COUNT(calendar.fiscal_quarter)",
+      "inputs": [
+        "calendar.fiscal_quarter"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.sort_order_sum",
+      "label": "Sum of sort_order",
+      "description": "Sum of calendar.sort_order.",
+      "formula": "SUM(calendar.sort_order)",
+      "inputs": [
+        "calendar.sort_order"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.sort_order_count",
+      "label": "Count of sort_order",
+      "description": "Count of non-null calendar.sort_order values.",
+      "formula": "COUNT(calendar.sort_order)",
+      "inputs": [
+        "calendar.sort_order"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.days_in_month_sum",
+      "label": "Sum of days_in_month",
+      "description": "Sum of calendar.days_in_month.",
+      "formula": "SUM(calendar.days_in_month)",
+      "inputs": [
+        "calendar.days_in_month"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.days_in_month_count",
+      "label": "Count of days_in_month",
+      "description": "Count of non-null calendar.days_in_month values.",
+      "formula": "COUNT(calendar.days_in_month)",
+      "inputs": [
+        "calendar.days_in_month"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.previous_year_sum",
+      "label": "Sum of previous_year",
+      "description": "Sum of calendar.previous_year.",
+      "formula": "SUM(calendar.previous_year)",
+      "inputs": [
+        "calendar.previous_year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.previous_year_count",
+      "label": "Count of previous_year",
+      "description": "Count of non-null calendar.previous_year values.",
+      "formula": "COUNT(calendar.previous_year)",
+      "inputs": [
+        "calendar.previous_year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.next_year_sum",
+      "label": "Sum of next_year",
+      "description": "Sum of calendar.next_year.",
+      "formula": "SUM(calendar.next_year)",
+      "inputs": [
+        "calendar.next_year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "calendar.next_year_count",
+      "label": "Count of next_year",
+      "description": "Count of non-null calendar.next_year values.",
+      "formula": "COUNT(calendar.next_year)",
+      "inputs": [
+        "calendar.next_year"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "calendar.calendar_id_to_year_count_ratio",
+      "label": "calendar_id vs year (count ratio)",
+      "description": "Ratio of non-null calendar.calendar_id count to non-null calendar.year count.",
+      "formula": "COUNT(calendar.calendar_id) / COUNT(calendar.year)",
+      "inputs": [
+        "calendar.calendar_id",
+        "calendar.year"
+      ],
+      "format": "number",
+      "decimals": 4,
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.branch_id_sum",
+      "label": "Sum of branch_id",
+      "description": "Sum of branch.branch_id.",
+      "formula": "SUM(branch.branch_id)",
+      "inputs": [
+        "branch.branch_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.branch_id_count",
+      "label": "Count of branch_id",
+      "description": "Count of non-null branch.branch_id values.",
+      "formula": "COUNT(branch.branch_id)",
+      "inputs": [
+        "branch.branch_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.latitude_sum",
+      "label": "Sum of latitude",
+      "description": "Sum of branch.latitude.",
+      "formula": "SUM(branch.latitude)",
+      "inputs": [
+        "branch.latitude"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.longitude_sum",
+      "label": "Sum of longitude",
+      "description": "Sum of branch.longitude.",
+      "formula": "SUM(branch.longitude)",
+      "inputs": [
+        "branch.longitude"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.employee_count_sum",
+      "label": "Sum of employee_count",
+      "description": "Sum of branch.employee_count.",
+      "formula": "SUM(branch.employee_count)",
+      "inputs": [
+        "branch.employee_count"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.employee_count_count",
+      "label": "Count of employee_count",
+      "description": "Count of non-null branch.employee_count values.",
+      "formula": "COUNT(branch.employee_count)",
+      "inputs": [
+        "branch.employee_count"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.floor_count_sum",
+      "label": "Sum of floor_count",
+      "description": "Sum of branch.floor_count.",
+      "formula": "SUM(branch.floor_count)",
+      "inputs": [
+        "branch.floor_count"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.floor_count_count",
+      "label": "Count of floor_count",
+      "description": "Count of non-null branch.floor_count values.",
+      "formula": "COUNT(branch.floor_count)",
+      "inputs": [
+        "branch.floor_count"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.capacity_sum",
+      "label": "Sum of capacity",
+      "description": "Sum of branch.capacity.",
+      "formula": "SUM(branch.capacity)",
+      "inputs": [
+        "branch.capacity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.capacity_count",
+      "label": "Count of capacity",
+      "description": "Count of non-null branch.capacity values.",
+      "formula": "COUNT(branch.capacity)",
+      "inputs": [
+        "branch.capacity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "branch.annual_target_sum",
+      "label": "Sum of annual_target",
+      "description": "Sum of branch.annual_target.",
+      "formula": "SUM(branch.annual_target)",
+      "inputs": [
+        "branch.annual_target"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.monthly_target_sum",
+      "label": "Sum of monthly_target",
+      "description": "Sum of branch.monthly_target.",
+      "formula": "SUM(branch.monthly_target)",
+      "inputs": [
+        "branch.monthly_target"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.rating_sum",
+      "label": "Sum of rating",
+      "description": "Sum of branch.rating.",
+      "formula": "SUM(branch.rating)",
+      "inputs": [
+        "branch.rating"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(3, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "branch.branch_id_to_latitude_count_ratio",
+      "label": "branch_id vs latitude (count ratio)",
+      "description": "Ratio of non-null branch.branch_id count to non-null branch.latitude count.",
+      "formula": "COUNT(branch.branch_id) / COUNT(branch.latitude)",
+      "inputs": [
+        "branch.branch_id",
+        "branch.latitude"
+      ],
+      "format": "number",
+      "decimals": 4,
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_id_sum",
+      "label": "Sum of sales_id",
+      "description": "Sum of sales.sales_id.",
+      "formula": "SUM(sales.sales_id)",
+      "inputs": [
+        "sales.sales_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_id_count",
+      "label": "Count of sales_id",
+      "description": "Count of non-null sales.sales_id values.",
+      "formula": "COUNT(sales.sales_id)",
+      "inputs": [
+        "sales.sales_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.calendar_id_sum",
+      "label": "Sum of calendar_id",
+      "description": "Sum of sales.calendar_id.",
+      "formula": "SUM(sales.calendar_id)",
+      "inputs": [
+        "sales.calendar_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.calendar_id_count",
+      "label": "Count of calendar_id",
+      "description": "Count of non-null sales.calendar_id values.",
+      "formula": "COUNT(sales.calendar_id)",
+      "inputs": [
+        "sales.calendar_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.branch_id_sum",
+      "label": "Sum of branch_id",
+      "description": "Sum of sales.branch_id.",
+      "formula": "SUM(sales.branch_id)",
+      "inputs": [
+        "sales.branch_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.branch_id_count",
+      "label": "Count of branch_id",
+      "description": "Count of non-null sales.branch_id values.",
+      "formula": "COUNT(sales.branch_id)",
+      "inputs": [
+        "sales.branch_id"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.quantity_sum",
+      "label": "Sum of quantity",
+      "description": "Sum of sales.quantity.",
+      "formula": "SUM(sales.quantity)",
+      "inputs": [
+        "sales.quantity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.quantity_count",
+      "label": "Count of quantity",
+      "description": "Count of non-null sales.quantity values.",
+      "formula": "COUNT(sales.quantity)",
+      "inputs": [
+        "sales.quantity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.returned_quantity_sum",
+      "label": "Sum of returned_quantity",
+      "description": "Sum of sales.returned_quantity.",
+      "formula": "SUM(sales.returned_quantity)",
+      "inputs": [
+        "sales.returned_quantity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.returned_quantity_count",
+      "label": "Count of returned_quantity",
+      "description": "Count of non-null sales.returned_quantity values.",
+      "formula": "COUNT(sales.returned_quantity)",
+      "inputs": [
+        "sales.returned_quantity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.cancelled_quantity_sum",
+      "label": "Sum of cancelled_quantity",
+      "description": "Sum of sales.cancelled_quantity.",
+      "formula": "SUM(sales.cancelled_quantity)",
+      "inputs": [
+        "sales.cancelled_quantity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.cancelled_quantity_count",
+      "label": "Count of cancelled_quantity",
+      "description": "Count of non-null sales.cancelled_quantity values.",
+      "formula": "COUNT(sales.cancelled_quantity)",
+      "inputs": [
+        "sales.cancelled_quantity"
+      ],
+      "format": "number",
+      "decimals": 0,
+      "type": "integer",
+      "nullable": false,
+      "source_model": null
+    },
+    {
+      "name": "sales.unit_price_sum",
+      "label": "Sum of unit_price",
+      "description": "Sum of sales.unit_price.",
+      "formula": "SUM(sales.unit_price)",
+      "inputs": [
+        "sales.unit_price"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.discount_amount_sum",
+      "label": "Sum of discount_amount",
+      "description": "Sum of sales.discount_amount.",
+      "formula": "SUM(sales.discount_amount)",
+      "inputs": [
+        "sales.discount_amount"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.tax_amount_sum",
+      "label": "Sum of tax_amount",
+      "description": "Sum of sales.tax_amount.",
+      "formula": "SUM(sales.tax_amount)",
+      "inputs": [
+        "sales.tax_amount"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.cost_amount_sum",
+      "label": "Sum of cost_amount",
+      "description": "Sum of sales.cost_amount.",
+      "formula": "SUM(sales.cost_amount)",
+      "inputs": [
+        "sales.cost_amount"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sell_excl_ty_sum",
+      "label": "Sum of sell_excl_ty",
+      "description": "Sum of sales.sell_excl_ty.",
+      "formula": "SUM(sales.sell_excl_ty)",
+      "inputs": [
+        "sales.sell_excl_ty"
+      ],
+      "format": "number",
+      "decimals": 6,
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sell_incl_ty_sum",
+      "label": "Sum of sell_incl_ty",
+      "description": "Sum of sales.sell_incl_ty.",
+      "formula": "SUM(sales.sell_incl_ty)",
+      "inputs": [
+        "sales.sell_incl_ty"
+      ],
+      "format": "number",
+      "decimals": 6,
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.profit_amount_sum",
+      "label": "Sum of profit_amount",
+      "description": "Sum of sales.profit_amount.",
+      "formula": "SUM(sales.profit_amount)",
+      "inputs": [
+        "sales.profit_amount"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(18, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.discount_percentage_sum",
+      "label": "Sum of discount_percentage",
+      "description": "Sum of sales.discount_percentage.",
+      "formula": "SUM(sales.discount_percentage)",
+      "inputs": [
+        "sales.discount_percentage"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(5, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.tax_percentage_sum",
+      "label": "Sum of tax_percentage",
+      "description": "Sum of sales.tax_percentage.",
+      "formula": "SUM(sales.tax_percentage)",
+      "inputs": [
+        "sales.tax_percentage"
+      ],
+      "format": "number",
+      "decimals": 2,
+      "type": "decimal(5, 2)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.qty_ty_sum",
+      "label": "Sum of qty_ty",
+      "description": "Sum of sales.qty_ty.",
+      "formula": "SUM(sales.qty_ty)",
+      "inputs": [
+        "sales.qty_ty"
+      ],
+      "format": "number",
+      "decimals": 6,
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    },
+    {
+      "name": "sales.sales_id_to_calendar_id_count_ratio",
+      "label": "sales_id vs calendar_id (count ratio)",
+      "description": "Ratio of non-null sales.sales_id count to non-null sales.calendar_id count.",
+      "formula": "COUNT(sales.sales_id) / COUNT(sales.calendar_id)",
+      "inputs": [
+        "sales.sales_id",
+        "sales.calendar_id"
+      ],
+      "format": "number",
+      "decimals": 4,
+      "type": "decimal(38, 6)",
+      "nullable": true,
+      "source_model": null
+    }
+  ]
+}

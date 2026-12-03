@@ -1,0 +1,5 @@
+{
+  "model": "boxersample",
+  "dimensions": ["branch.name", "branch.city", "branch.region"],
+  "limit": 5
+}

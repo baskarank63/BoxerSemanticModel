@@ -1,0 +1,8 @@
+{
+  "model": "boxersample",
+  "dimensions": ["branch.name"],
+  "calculations": ["sales.sell_excl_ty_sum"],
+  "order_by": [{ "field": "branch.name", "desc": false }],
+  "limit": 3,
+  "offset": 3
+}

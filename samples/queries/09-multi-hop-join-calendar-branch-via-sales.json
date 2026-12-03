@@ -1,0 +1,5 @@
+{
+  "model": "boxersample",
+  "dimensions": ["calendar.year_month", "branch.region"],
+  "limit": 10
+}

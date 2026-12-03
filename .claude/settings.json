@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(netstat -ano)",
+      "Bash(kill -9 30120)",
+      "Bash(dotnet user-secrets *)",
+      "Bash(ASPNETCORE_ENVIRONMENT=Development ASPNETCORE_URLS=\"https://localhost:7166\" nohup dotnet bin/Debug/net10.0/Boxer.Api.dll)",
+      "Bash(echo \"started pid $!\")",
+      "Bash(kill -9 %1)"
+    ]
+  }
+}

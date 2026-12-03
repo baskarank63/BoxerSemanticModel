@@ -1,0 +1,7 @@
+{
+  "model": "boxersample",
+  "dimensions": ["calendar.calendar_type_name", "calendar.year_month"],
+  "calculations": ["calendar.calendar_id_count"],
+  "order_by": [{ "field": "calendar.year_month", "desc": false }],
+  "limit": 10
+}

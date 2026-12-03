@@ -1,0 +1,7 @@
+{
+  "model": "boxersample",
+  "dimensions": ["calendar.year_month"],
+  "calculations": ["sales.sell_excl_ty_sum"],
+  "order_by": [{ "field": "calendar.year_month", "desc": false }],
+  "limit": 12
+}
