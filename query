@@ -1,0 +1,22 @@
+{
+  "model": "boxersample",
+  "dimensions": ["calendar.year_month"],
+  "measures": [
+    "calendar.calendar_id"
+  ],
+  "calculations": ["calendar.calendar_id_count", "calendar.year_sum"],
+  "filters": [
+    { "field": "calendar.calendar_id", "op": "=", "value": "1" },
+    { "field": "calendar.year", "op": ">=", "value": 2024 },
+    {
+      "operator": "OR",
+      "conditions": [
+        { "field": "calendar.quarter", "op": "=", "value": 1 },
+        { "field": "calendar.quarter", "op": "=", "value": 2 }
+      ]
+    }
+  ],
+  "order_by": [{ "field": "calendar.year_month", "desc": false }],
+  "limit": 100,
+  "offset": 0
+}

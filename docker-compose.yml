@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-Admin@123}
+    ports:
+      - "5433:5432"   # host access for loading/inspecting model databases (5433 avoids a local Postgres on 5432)
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Optional: *.sql / *.sh placed here run once on first init to create model databases.
+      # - ./db-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "5174:8080"
+    environment:
+      # Non-Development => signing key is mandatory. Override via .env; the default is for local use only.
+      SelfIssuedToken__SigningKey: ${SIGNING_KEY:-change-me-local-only-0123456789abcdef0123456789abcdef}
+      Databases__Servers__0__Provider: PostgreSql
+      Databases__Servers__0__ConnectionString: Host=postgres;Port=5432;Username=postgres;Password=${POSTGRES_PASSWORD:-Admin@123}
+      Cache__Backend: Memory
+    volumes:
+      - apilogs:/app/logs
+
+volumes:
+  pgdata:
+  apilogs:

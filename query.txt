@@ -1,0 +1,259 @@
+DROP TABLE IF EXISTS sales;
+DROP TABLE IF EXISTS branch;
+DROP TABLE IF EXISTS calendar;
+
+CREATE TABLE calendar
+(
+    calendar_id          INTEGER PRIMARY KEY,
+    year_month           VARCHAR(6) NOT NULL,
+    year                  INTEGER NOT NULL,
+    month                 INTEGER NOT NULL,
+    month_name            VARCHAR(20),
+    quarter               INTEGER,
+    quarter_name          VARCHAR(20),
+    week_number           INTEGER,
+    day_number            INTEGER,
+    day_name              VARCHAR(20),
+
+    calendar_type_id      INTEGER NOT NULL,
+    calendar_type_name    VARCHAR(30),
+
+    calendar_date         DATE,
+    month_start_date      DATE,
+
+    fiscal_year           INTEGER,
+    fiscal_month          INTEGER,
+    fiscal_quarter        INTEGER,
+
+    is_weekend            BOOLEAN,
+    is_holiday            BOOLEAN,
+
+    holiday_name          VARCHAR(100),
+    season                VARCHAR(30),
+    period_code           VARCHAR(20),
+    period_description    TEXT,
+
+    created_by            VARCHAR(50),
+    updated_by            VARCHAR(50),
+
+    created_at            TIMESTAMP,
+    updated_at            TIMESTAMP,
+
+    sort_order            INTEGER,
+    days_in_month         INTEGER,
+
+    previous_year         INTEGER,
+    next_year             INTEGER,
+
+    status                VARCHAR(20),
+    remarks               TEXT
+);
+
+
+CREATE TABLE branch
+(
+    branch_id             INTEGER PRIMARY KEY,
+    branch_code           VARCHAR(20) NOT NULL,
+    name                  VARCHAR(100) NOT NULL,
+    short_name            VARCHAR(50),
+    region                VARCHAR(100),
+    country               VARCHAR(50),
+    city                  VARCHAR(100),
+    province              VARCHAR(100),
+    postal_code            VARCHAR(20),
+    address_line1         VARCHAR(200),
+    address_line2         VARCHAR(200),
+
+    manager_name          VARCHAR(100),
+    manager_email         VARCHAR(150),
+    phone_number          VARCHAR(30),
+
+    branch_type           VARCHAR(50),
+    business_unit         VARCHAR(100),
+    sales_channel         VARCHAR(50),
+    currency_code         CHAR(3),
+
+    opened_date           DATE,
+    closed_date           DATE,
+
+    latitude              DOUBLE PRECISION,
+    longitude             DOUBLE PRECISION,
+
+    employee_count        INTEGER,
+    floor_count           INTEGER,
+    capacity              INTEGER,
+
+    annual_target         NUMERIC(18,2),
+    monthly_target        NUMERIC(18,2),
+
+    is_active             BOOLEAN,
+    is_head_office        BOOLEAN,
+
+    rating                NUMERIC(3,2),
+    status                VARCHAR(30),
+
+    created_by            VARCHAR(50),
+    updated_by            VARCHAR(50),
+
+    created_at            TIMESTAMP,
+    updated_at            TIMESTAMP,
+
+    description           TEXT,
+    remarks               TEXT
+);
+
+
+DROP TABLE IF EXISTS sales;
+
+CREATE TABLE sales
+(
+    sales_id BIGSERIAL PRIMARY KEY,
+
+    calendar_id INTEGER NOT NULL,
+    branch_id INTEGER NOT NULL,
+
+    transaction_code VARCHAR(30),
+    invoice_number VARCHAR(50),
+    customer_code VARCHAR(50),
+    product_code VARCHAR(50),
+    product_name VARCHAR(150),
+    product_category VARCHAR(100),
+    product_brand VARCHAR(100),
+    supplier_name VARCHAR(150),
+
+    sales_channel VARCHAR(50),
+    payment_method VARCHAR(50),
+    currency_code CHAR(3),
+
+    transaction_date DATE,
+    delivery_date DATE,
+    transaction_timestamp TIMESTAMP,
+
+    quantity INTEGER,
+    returned_quantity INTEGER,
+    cancelled_quantity INTEGER,
+
+    unit_price NUMERIC(18,2),
+    discount_amount NUMERIC(18,2),
+    tax_amount NUMERIC(18,2),
+    cost_amount NUMERIC(18,2),
+
+    sell_excl_ty NUMERIC(38,6),
+    sell_incl_ty NUMERIC(38,6),
+    profit_amount NUMERIC(18,2),
+
+    discount_percentage NUMERIC(5,2),
+    tax_percentage NUMERIC(5,2),
+
+    is_return BOOLEAN,
+    is_cancelled BOOLEAN,
+
+    customer_type VARCHAR(50),
+    sales_person VARCHAR(100),
+    sales_region VARCHAR(100),
+
+    order_status VARCHAR(30),
+    fulfillment_status VARCHAR(30),
+    source_system VARCHAR(50),
+
+    created_by VARCHAR(50),
+    updated_by VARCHAR(50),
+
+    created_at TIMESTAMP,
+    updated_at TIMESTAMP,
+
+    notes TEXT,
+
+    qty_ty NUMERIC(38,6),
+
+    CONSTRAINT fk_sales_calendar
+        FOREIGN KEY (calendar_id)
+        REFERENCES calendar(calendar_id),
+
+    CONSTRAINT fk_sales_branch
+        FOREIGN KEY (branch_id)
+        REFERENCES branch(branch_id)
+);
+
+
+INSERT INTO public.calendar
+(
+    calendar_id, year_month, year, month, month_name,
+    quarter, quarter_name, week_number, day_number, day_name,
+    calendar_type_id, calendar_type_name, calendar_date,
+    month_start_date, fiscal_year, fiscal_month, fiscal_quarter,
+    is_weekend, is_holiday, season, period_code,
+    created_by, created_at, status
+)
+VALUES
+(1001,'202601',2026,1,'January',1,'Q1',1,1,'Thursday',1,'Standard','2026-01-01','2026-01-01',2026,1,1,false,true,'Winter','P01','Admin',CURRENT_TIMESTAMP,'Active'),
+(1002,'202602',2026,2,'February',1,'Q1',5,1,'Sunday',2,'Fiscal','2026-02-01','2026-02-01',2026,2,1,true,false,'Winter','P02','Admin',CURRENT_TIMESTAMP,'Active'),
+(1003,'202603',2026,3,'March',1,'Q1',9,1,'Monday',3,'Retail','2026-03-01','2026-03-01',2026,3,1,false,false,'Spring','P03','Admin',CURRENT_TIMESTAMP,'Active'),
+(1004,'202604',2026,4,'April',2,'Q2',14,1,'Wednesday',4,'Retail','2026-04-01','2026-04-01',2026,4,2,false,false,'Summer','P04','Admin',CURRENT_TIMESTAMP,'Active'),
+(1005,'202605',2026,5,'May',2,'Q2',18,1,'Friday',5,'Manufacturing','2026-05-01','2026-05-01',2026,5,2,false,false,'Summer','P05','Admin',CURRENT_TIMESTAMP,'Active'),
+(1006,'202606',2026,6,'June',2,'Q2',23,1,'Monday',6,'Operations','2026-06-01','2026-06-01',2026,6,2,false,false,'Summer','P06','Admin',CURRENT_TIMESTAMP,'Active'),
+(1007,'202607',2026,7,'July',3,'Q3',27,1,'Wednesday',7,'Project','2026-07-01','2026-07-01',2026,7,3,false,false,'Rainy','P07','Admin',CURRENT_TIMESTAMP,'Active'),
+(1008,'202608',2026,8,'August',3,'Q3',31,1,'Saturday',1,'Standard','2026-08-01','2026-08-01',2026,8,3,true,false,'Rainy','P08','Admin',CURRENT_TIMESTAMP,'Active'),
+(1009,'202609',2026,9,'September',3,'Q3',36,1,'Tuesday',2,'Fiscal','2026-09-01','2026-09-01',2026,9,3,false,false,'Rainy','P09','Admin',CURRENT_TIMESTAMP,'Active'),
+(1010,'202610',2026,10,'October',4,'Q4',40,1,'Thursday',4,'Retail','2026-10-01','2026-10-01',2026,10,4,false,false,'Autumn','P10','Admin',CURRENT_TIMESTAMP,'Active');
+
+
+INSERT INTO public.branch
+(
+    branch_id, branch_code, name, region, country,
+    city, manager_name, manager_email,
+    sales_channel, currency_code,
+    employee_count, annual_target,
+    monthly_target, is_active,
+    rating, status, created_by, created_at
+)
+VALUES
+(1,'BR001','Chennai Branch','South','India','Chennai','Ravi','ravi@company.com','Store','INR',50,5000000,400000,true,4.5,'Active','Admin',CURRENT_TIMESTAMP),
+(2,'BR002','Bangalore Branch','South','India','Bangalore','Suresh','suresh@company.com','Online','INR',60,6000000,500000,true,4.6,'Active','Admin',CURRENT_TIMESTAMP),
+(3,'BR003','Mumbai Branch','West','India','Mumbai','Arun','arun@company.com','Distributor','INR',75,7500000,600000,true,4.7,'Active','Admin',CURRENT_TIMESTAMP),
+(4,'BR004','Delhi Branch','North','India','Delhi','Raj','raj@company.com','Store','INR',65,6500000,550000,true,4.3,'Active','Admin',CURRENT_TIMESTAMP),
+(5,'BR005','Hyderabad Branch','South','India','Hyderabad','Kiran','kiran@company.com','Online','INR',55,5500000,450000,true,4.4,'Active','Admin',CURRENT_TIMESTAMP),
+(6,'BR006','Pune Branch','West','India','Pune','Mohan','mohan@company.com','Store','INR',45,4500000,350000,true,4.2,'Active','Admin',CURRENT_TIMESTAMP),
+(7,'BR007','Kolkata Branch','East','India','Kolkata','Vimal','vimal@company.com','Distributor','INR',70,7000000,580000,true,4.8,'Active','Admin',CURRENT_TIMESTAMP),
+(8,'BR008','Coimbatore Branch','South','India','Coimbatore','Bala','bala@company.com','Store','INR',40,4000000,300000,true,4.1,'Active','Admin',CURRENT_TIMESTAMP),
+(9,'BR009','Jaipur Branch','North','India','Jaipur','Deepak','deepak@company.com','Online','INR',52,5200000,420000,true,4.0,'Active','Admin',CURRENT_TIMESTAMP),
+(10,'BR010','Ahmedabad Branch','West','India','Ahmedabad','Ganesh','ganesh@company.com','Store','INR',68,6800000,570000,true,4.5,'Active','Admin',CURRENT_TIMESTAMP);
+
+
+INSERT INTO public.sales
+(
+    calendar_id, branch_id, transaction_code,
+    invoice_number, customer_code,
+    product_code, product_name,
+    product_category, sales_channel,
+    payment_method, currency_code,
+    transaction_date, quantity,
+    unit_price, discount_amount,
+    tax_amount, cost_amount,
+    sell_excl_ty, sell_incl_ty,
+    profit_amount, is_return,
+    is_cancelled, customer_type,
+    sales_person, order_status,
+    fulfillment_status, source_system,
+    created_by, created_at, qty_ty
+)
+VALUES
+(1001,1,'TXN001','INV001','CUS001','P001','Laptop','Electronics','Store','Card','INR','2026-01-01',2,50000,1000,9000,80000,100000,109000,20000,false,false,'Retail','Kannan','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,2),
+
+(1002,2,'TXN002','INV002','CUS002','P002','Mobile','Electronics','Online','UPI','INR','2026-02-01',5,20000,1500,8500,70000,100000,108500,30000,false,false,'Retail','Ravi','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,5),
+
+(1003,3,'TXN003','INV003','CUS003','P003','Chair','Furniture','Distributor','Cash','INR','2026-03-01',10,5000,500,4500,30000,50000,54500,20000,false,false,'Corporate','Arun','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,10),
+
+(1004,4,'TXN004','INV004','CUS004','P004','Table','Furniture','Store','Card','INR','2026-04-01',8,7000,1000,5600,35000,56000,61600,21000,false,false,'Retail','Raj','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,8),
+
+(1005,5,'TXN005','INV005','CUS005','P005','Monitor','Electronics','Online','UPI','INR','2026-05-01',6,15000,1200,7200,60000,90000,97200,30000,false,false,'Retail','Kiran','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,6),
+
+(1006,6,'TXN006','INV006','CUS006','P006','Keyboard','Accessories','Store','Cash','INR','2026-06-01',20,1000,200,3600,12000,20000,23600,8000,false,false,'Retail','Mohan','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,20),
+
+(1007,7,'TXN007','INV007','CUS007','P007','Mouse','Accessories','Distributor','Card','INR','2026-07-01',25,800,150,3575,10000,20000,23575,10000,false,false,'Corporate','Vimal','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,25),
+
+(1008,8,'TXN008','INV008','CUS008','P008','Printer','Electronics','Store','Card','INR','2026-08-01',3,12000,500,6210,25000,36000,42210,11000,false,false,'Retail','Bala','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,3),
+
+(1009,9,'TXN009','INV009','CUS009','P009','Scanner','Electronics','Online','UPI','INR','2026-09-01',4,9000,400,6336,22000,36000,42336,14000,false,false,'Retail','Deepak','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,4),
+
+(1010,10,'TXN010','INV010','CUS010','P010','Projector','Electronics','Store','Card','INR','2026-10-01',2,30000,1000,10620,40000,60000,70620,20000,false,false,'Corporate','Ganesh','Completed','Delivered','ERP','Admin',CURRENT_TIMESTAMP,2);
